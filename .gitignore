@@ -1,0 +1,10 @@
+# Sembunyikan brankas rahasia
+.env
+
+# Sembunyikan folder lingkungan virtual Python
+venv/
+env/
+__pycache__/
+
+# Sembunyikan dataset mentah (opsional, agar GitHub tidak penuh)
+dataset_bersih_gemini.csv

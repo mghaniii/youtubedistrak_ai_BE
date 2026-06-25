@@ -20,8 +20,8 @@ app.add_middleware(
 
 # 3. LOAD MODEL KE MEMORI GLOBAL (Hanya dieksekusi 1x saat server start)
 print("=== SEDANG MEMUAT OTAK AI KE RAM ===")
-model = joblib.load('model_youtube.pkl')
-vectorizer = joblib.load('vectorizer_youtube.pkl')
+model = joblib.load('model_youtube1.pkl')
+vectorizer = joblib.load('vectorizer_youtube1.pkl')
 print("=== OTAK AI SIAP DIGUNAKAN ===")
 
 
